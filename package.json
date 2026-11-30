@@ -2,6 +2,7 @@
   "name": "thomann-analysis",
   "version": "0.2.0",
   "private": true,
+  "license": "Unlicense",
   "type": "module",
   "description": "Turn a Thomann order history into a static, searchable purchasing-report site.",
   "engines": {
