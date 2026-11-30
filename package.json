@@ -1,0 +1,23 @@
+{
+  "name": "thomann-analysis",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn a Thomann order history into a static, searchable purchasing-report site.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "collect": "node scripts/collector.js",
+    "ingest": "node src/cli.js ingest",
+    "build": "node src/cli.js build",
+    "report": "node src/cli.js report",
+    "package": "node src/cli.js package",
+    "harvest": "node src/cli.js harvest",
+    "serve": "node scripts/serve.js output/report 8080",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "jsdom": "^26.0.0"
+  }
+}

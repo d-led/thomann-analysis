@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><title>Auftrag ansehen – Musikhaus Thomann</title></head>
+<body>
+<div id="fx-flyin-mythomann-nav">
+  <div class="fx-text mythomann-flyin-customer-info" data-mch="true">
+    Example Customer<br>
+    customer@example.org<br>
+    Kunden-Nr. 999999
+  </div>
+</div>
+
+<main id="main">
+  <h1 class="fx-headline fx-headline--1">Bestellung vom 30.09.2026</h1>
+
+  <div class="mythomann-order-status">
+    <div class="fx-infobox">
+      <div class="fx-infobox__content">
+        <h2 class="fx-headline fx-headline--4 mythomann-order-status__title-h4" aria-label="Auftragsstatus: Abgeschlossen">Abgeschlossen</h2>
+        <div class="fx-text fx-text--no-margin">Auftrag vollständig versendet</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mythomann-order-entry__row mythomann-order-details">
+    <hr class="mythomann-order-details__line">
+    <div class="fx-grid">
+      <div class="fx-grid__col fx-col--4">Auftrag Nr.</div>
+      <div class="fx-grid__col fx-col--8"><span class="fx-text fx-text--bold">202600.000001</span></div>
+      <div class="fx-grid__col fx-col--4">Auftragsart</div>
+      <div class="fx-grid__col fx-col--8"><span class="fx-text fx-text--bold">Kundenauftrag/-Bestellung</span></div>
+      <div class="fx-grid__col fx-col--4">Kunden-Nr.</div>
+      <div class="fx-grid__col fx-col--8"><span class="fx-text fx-text--bold">999999</span></div>
+    </div>
+    <div class="fx-text-align--center mythomann-order-details__button">
+      <a class="fx-button" href="mythomann_invoice_90000003.pdf">Rechnung herunterladen</a>
+    </div>
+  </div>
+
+  <div class="mythomann-order-address">
+    <div class="mythomann-order-address__entry">
+      <div class="mythomann-order-address__type">Lieferanschrift</div>
+      Example Customer<br>Example Street 1<br>12345 Example City<br>Germany
+    </div>
+  </div>
+
+  <div class="mythomann-order-articles">
+    <a id="packages"></a>
+    <div class="package">
+      <div class="package__headline-wrapper">
+        <h2 class="fx-headline fx-headline--2 package__headline">Ihre bestellten Artikel</h2>
+        <div class="package__track-button-wrapper">
+          <a class="package__track-button fx-button" href="mythomann_tracking.html?trackingId=90000004">Sendung verfolgen</a>
+        </div>
+      </div>
+
+      <div class="article">
+        <div class="fx-grid">
+          <div class="fx-grid__col fx-col--12 fx-col--md-3">
+            <a class="article__image-wrapper" href="example_strings_10_46.htm">
+              <img class="article__image"
+                   src="https://thumbs.example.org/thumb/pics/prod/100001.jpg"
+                   alt="Example Strings 10-46"
+                   title="Example Strings 10-46, Nickel, light gauge">
+            </a>
+          </div>
+          <div class="fx-grid__col fx-col--12 fx-col--md-9">
+            <div class="article__headline">
+              <h3 class="fx-headline fx-headline--4 article__name">Example Strings 10-46</h3>
+            </div>
+            <div class="article__details">
+              <div class="article__detail">
+                <div class="article__title">Artikelnr.</div>
+                <div class="article__value">100001</div>
+              </div>
+              <div class="article__detail">
+                <div class="article__title">Einzelpreis</div>
+                <div class="article__value">9,90&nbsp;€</div>
+              </div>
+              <div class="article__detail">
+                <div class="article__title">Summe</div>
+                <div class="article__value"><strong>49,50&nbsp;€</strong></div>
+              </div>
+            </div>
+            <div class="article__status">
+              <div class="flex"><p class="text-xs md:text-sm">Sofort lieferbar</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="article">
+        <div class="fx-grid">
+          <div class="fx-grid__col fx-col--12 fx-col--md-3">
+            <a class="article__image-wrapper" href="example_gigbag.htm">
+              <img class="article__image"
+                   src="https://thumbs.example.org/thumb/pics/prod/100002.jpg"
+                   alt="Example Gigbag"
+                   title="Example Gigbag, 10 mm padding">
+            </a>
+          </div>
+          <div class="fx-grid__col fx-col--12 fx-col--md-9">
+            <div class="article__headline">
+              <span class="article__amount-wrapper">
+                <div class="article__amount"><span class="article__amount-text">4x</span></div>
+              </span>
+              <h3 class="fx-headline fx-headline--4 article__name">Example Gigbag</h3>
+            </div>
+            <div class="article__details">
+              <div class="article__detail">
+                <div class="article__title">Artikelnr.</div>
+                <div class="article__value">100002</div>
+              </div>
+              <div class="article__detail">
+                <div class="article__title">Einzelpreis</div>
+                <div class="article__value">14,90&nbsp;€</div>
+              </div>
+              <div class="article__detail">
+                <div class="article__title">Summe</div>
+                <div class="article__value"><strong>59,60&nbsp;€</strong></div>
+              </div>
+            </div>
+            <div class="article__status">
+              <div class="flex"><p class="text-xs md:text-sm">In 1-2 Wochen lieferbar</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mythomann-order-payment">
+    <div class="mythomann-order-payment__table">
+      <div class="fx-grid">
+        <div class="fx-grid__col fx-col--6">
+          <div class="mythomann-order-payment__table-row">
+            <div class="mythomann-order-payment__table-cell-header">Beleg Nr.</div>
+            <div class="mythomann-order-payment__table-cell">90000003</div>
+          </div>
+        </div>
+        <div class="fx-grid__col fx-col--6">
+          <div class="mythomann-order-payment__table-row">
+            <div class="mythomann-order-payment__table-cell-header">Betrag</div>
+            <div class="mythomann-order-payment__table-cell">113,10&nbsp;€</div>
+          </div>
+        </div>
+        <div class="fx-grid__col fx-col--12">
+          <div class="mythomann-order-payment__table-row">
+            <div class="mythomann-order-payment__table-cell-header">Zahlungsart</div>
+            <div class="mythomann-order-payment__table-cell">Paypal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mythomann-order-history">
+    <div class="fx-grid mythomann-order-history__entry">
+      <div class="mythomann-order-history__entry-content">
+        Datum 30.09.2026 · 22:47 Typ Versand Beschreibung Paket verschickt (10.80kg per Post)
+        Paketnummer: 140000000001
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
