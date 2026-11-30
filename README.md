@@ -76,6 +76,11 @@ and names the URL; nothing is stored for it and the work stays owed, so running
 again resumes. A discontinued article answers `404` and its page is kept, so it is
 never asked for again.
 
+The pauses, the retries and the caching behind this are in
+[`docs/development.md`](docs/development.md#being-a-good-guest) — the short of
+it: one request at a time with a gap, nothing fetched twice, and the shop's own
+`Retry-After` obeyed.
+
 ## More
 
 [`docs/development.md`](docs/development.md) — how it is put together, and where

@@ -66,6 +66,29 @@ is why the report can be rebuilt with no network and no browser.
 - An order page writes a follow-up line with no article name — the reason is the
   name, without the position number in front of it.
 
+## Being a good guest
+
+- **Ask only for what is missing.** `src/raw.js` stores a page once and never
+  rewrites it; `src/cache.js` answers any page, picture or invoice already on
+  disk from disk. A re-run of a finished harvest fetches nothing.
+- **One request at a time, with a gap.** `POLITE` in `src/config.js` is 900 ms
+  between pages and 250 ms between thumbnails; these are the requests a person
+  clicking through their own orders makes, at a person's pace.
+- **Honour the shop's own hint.** A `Retry-After` header — seconds or an HTTP
+  date — is waited out exactly, capped at a minute, for at most four attempts;
+  then the harvest stops and names the URL.
+- **Never remember a refusal as data.** A failure is not an order and not an
+  empty year: nothing is stored for it and the work stays owed.
+- **Remember what is gone.** A `404` page is kept with its body and never asked
+  for again (see the quirks above); a picture `404` is not remembered, because it
+  is not a picture.
+
+Static data is treated the same way on the reader's side: search is a vendored
+MiniSearch (no CDN), the report makes no request at all once open, and `build.js`
+stamps `?v=<build time>` on its scripts and `data.js` so a rebuilt report is
+never served from a stale browser cache. `serve.js` adds `Cache-Control:
+no-store` for the same reason — it is a preview, not the report.
+
 ## Tests and fixtures
 
 ```bash
